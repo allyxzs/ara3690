@@ -1,0 +1,33 @@
+{
+ "n": 3690,
+ "name": "Cartography & Map Making Route Planner",
+ "function": "plans a route over map sheets from your own distance and pace: moving time, stops and overall pace (no external map or navigation)",
+ "palette": "#e2e8f0",
+ "layout": "split",
+ "port": 36900,
+ "defaults": [
+  20.0,
+  4.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  5.5,
+  5.0,
+  0.5,
+  16.5
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Moving speed (km/h)",
+  "Stops",
+  "Minutes per stop"
+ ],
+ "outputs": [
+  "Total time (hours)",
+  "Moving time (hours)",
+  "Stop time (hours)",
+  "Overall pace (min/km)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 28 L44 16 L76 28 L106 16 V92 L76 104 L44 92 L14 104Z\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M44 16 V92 M76 28 V104\" stroke=\"#e2e8f0\" stroke-width=\"5\" opacity=\".7\"/></svg>"
+}
