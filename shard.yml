@@ -1,0 +1,10 @@
+name: ara3690
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cartography & Map Making Route Planner — plans a route over map sheets from your own distance and pace: moving time, stops and overall pace (no external map or navigation) (ARA 3690, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3690:
+    main: src/main.cr
